@@ -1,0 +1,17 @@
+{
+  "id": "agents-md-01-required-input",
+  "title": "Load repository instructions with a required input check",
+  "objective": "Before you load repository instructions, apply this check. Require a nonblank input string. On failure, request missing input.",
+  "scenario": "A coding assistant works in a monorepo with root and nested AGENTS.md files. The next requested operation is to load repository instructions.",
+  "family": "agents-md",
+  "difficulty": "foundation",
+  "prerequisites": [
+    "route-skill"
+  ],
+  "decision": {
+    "operation": "load repository instructions",
+    "guard": "required-input",
+    "field": "input_present",
+    "recovery": "request missing input"
+  }
+}

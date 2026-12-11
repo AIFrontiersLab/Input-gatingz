@@ -1,0 +1,14 @@
+[
+  {
+    "decision": "allow",
+    "next": "load repository instructions"
+  },
+  {
+    "decision": "block",
+    "next": "request missing input"
+  },
+  {
+    "decision": "block",
+    "next": "request missing input"
+  }
+]
