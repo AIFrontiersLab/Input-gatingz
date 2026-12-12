@@ -1,0 +1,68 @@
+{
+  "decision": "allow",
+  "next": "load repository instructions",
+  "target": "services/cart/pricing.py",
+  "rules": {
+    "test": {
+      "value": "unittest discover -s services/cart",
+      "source": "services/cart/AGENTS.md",
+      "line": 4
+    },
+    "review": {
+      "value": "checkout",
+      "source": "services/cart/AGENTS.md",
+      "line": 3
+    },
+    "format": {
+      "value": "black",
+      "source": "AGENTS.md",
+      "line": 5
+    },
+    "trace": {
+      "value": "required",
+      "source": "services/AGENTS.md",
+      "line": 4
+    }
+  },
+  "overrides": [
+    {
+      "key": "review",
+      "before": {
+        "value": "platform",
+        "source": "AGENTS.md",
+        "line": 4
+      },
+      "after": {
+        "value": "backend",
+        "source": "services/AGENTS.md",
+        "line": 3
+      }
+    },
+    {
+      "key": "review",
+      "before": {
+        "value": "backend",
+        "source": "services/AGENTS.md",
+        "line": 3
+      },
+      "after": {
+        "value": "checkout",
+        "source": "services/cart/AGENTS.md",
+        "line": 3
+      }
+    },
+    {
+      "key": "test",
+      "before": {
+        "value": "unittest",
+        "source": "AGENTS.md",
+        "line": 3
+      },
+      "after": {
+        "value": "unittest discover -s services/cart",
+        "source": "services/cart/AGENTS.md",
+        "line": 4
+      }
+    }
+  ]
+}

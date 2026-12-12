@@ -1,0 +1,50 @@
+{
+  "decision": "allow",
+  "next": "load repository instructions",
+  "target": "web/cart.js",
+  "rules": {
+    "test": {
+      "value": "npm test",
+      "source": "web/AGENTS.md",
+      "line": 3
+    },
+    "review": {
+      "value": "platform",
+      "source": "AGENTS.md",
+      "line": 4
+    },
+    "format": {
+      "value": "prettier",
+      "source": "web/AGENTS.md",
+      "line": 4
+    }
+  },
+  "overrides": [
+    {
+      "key": "test",
+      "before": {
+        "value": "unittest",
+        "source": "AGENTS.md",
+        "line": 3
+      },
+      "after": {
+        "value": "npm test",
+        "source": "web/AGENTS.md",
+        "line": 3
+      }
+    },
+    {
+      "key": "format",
+      "before": {
+        "value": "black",
+        "source": "AGENTS.md",
+        "line": 5
+      },
+      "after": {
+        "value": "prettier",
+        "source": "web/AGENTS.md",
+        "line": 4
+      }
+    }
+  ]
+}
